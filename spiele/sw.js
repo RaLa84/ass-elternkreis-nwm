@@ -1,13 +1,14 @@
 // Service Worker: macht die Spiele nach dem ersten Aufruf offline spielbar.
 // Strategie: sofort aus dem Cache liefern, im Hintergrund still aktualisieren.
-const CACHE = 'spiele-v5';
+const CACHE = 'spiele-v6';
 const FILES = [
   './haende-spiel.html',
   './atem-ballon.html',
   './tier-pause.html',
   './zeit-uhr.html',
   '../images/ASS_infinity_awareness_symbol.png',
-  '../images/logoneu.jpg'
+  '../images/favicon.ico',
+  '../images/favicon-192.png'
 ];
 const PATHS = FILES.map((f) => new URL(f, self.location).pathname);
 
