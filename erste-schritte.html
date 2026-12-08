@@ -14,29 +14,8 @@
     <link rel="icon" href="images/favicon.ico" sizes="any">
     <link rel="icon" href="images/favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
     <!-- Inter Font -->
     <link rel="stylesheet" href="fonts/inter/inter.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        forest: '#1b4332',
-                        'forest-light': '#2d6a4f',
-                        sunflower: '#FFC107',
-                        'sunflower-hover': '#E6A800',
-                        brown: '#3E2723',
-                        softwhite: '#FAFAF8',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                    },
-                },
-            },
-        }
-    </script>
     <link rel="stylesheet" href="style.css">
     <style>
         .animate-on-scroll {
@@ -49,6 +28,8 @@
             transform: translateY(0);
         }
     </style>
+    <!-- Tailwind (statisch gebaut, siehe build-css.sh) -->
+    <link rel="stylesheet" href="css/tailwind.css">
 </head>
 <body class="bg-softwhite text-brown font-sans antialiased">
     <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:bg-white focus:px-4 focus:py-2 focus:z-50 focus:rounded">Zum Inhalt springen</a>

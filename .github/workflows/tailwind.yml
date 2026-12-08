@@ -1,0 +1,49 @@
+# Baut css/tailwind.css (und css/tailwind-faq.css) bei jedem Push neu und committet sie,
+# falls sich etwas geändert hat. So sind auch Klassen aus neuen Seiten abgedeckt,
+# die z. B. von der n8n-Pipeline direkt gepusht werden.
+name: Tailwind CSS bauen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - '**.js'
+      - '.claude/commands/**'
+      - 'STYLEGUIDE.md'
+      - 'css/tailwind.input.css'
+      - 'build-css.sh'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tailwind-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: CSS bauen
+        run: sh build-css.sh
+
+      - name: Committen, falls geändert
+        run: |
+          if git diff --quiet -- css/; then
+            echo "CSS unverändert."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add css/tailwind.css css/tailwind-faq.css
+          git commit -m "CSS: Tailwind neu gebaut"
+          git pull --rebase
+          git push

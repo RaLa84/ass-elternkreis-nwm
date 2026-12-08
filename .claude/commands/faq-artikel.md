@@ -20,6 +20,7 @@ Erstelle einen neuen FAQ-Artikel zum Thema: **$ARGUMENTS**
    - `faq.html` aktualisieren: Link zum neuen Artikel in der passenden Sektion hinzufuegen
    - `searchindex.json` aktualisieren: Neuen Eintrag mit title, category, preview, url und tags hinzufuegen
    - Prev/Next-Navigation pruefen und ggf. beim vorherigen Artikel den Next-Link setzen
+   - Tailwind-CSS neu bauen: `sh build-css.sh` (sonst fehlen neu verwendete Klassen; GitHub baut nach dem Push zwar automatisch nach, aber lokal sieht man es sonst nicht)
 
 ## Content-Richtlinien
 
@@ -74,24 +75,6 @@ Blaue Box (Info/Schritte):
     <link rel="icon" href="../images/favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="stylesheet" href="../fonts/inter/inter.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forest: { DEFAULT: '#1b4332', light: '#2d6a4f' },
-            sunflower: { DEFAULT: '#FFC107', hover: '#E6A800' },
-            brown: '#3E2723',
-            softwhite: '#FAFAF8',
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-    </script>
     <link rel="stylesheet" href="../style.css">
     <script type="application/ld+json">
     {
@@ -120,6 +103,8 @@ Blaue Box (Info/Schritte):
     .prose-custom strong { color: #1f2937; font-weight: 700; }
     .prose-custom em { font-style: italic; }
     </style>
+    <!-- Tailwind (statisch gebaut, siehe build-css.sh) -->
+    <link rel="stylesheet" href="../css/tailwind.css">
 </head>
 
 <body class="bg-softwhite text-brown font-sans antialiased">

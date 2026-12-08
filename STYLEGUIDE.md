@@ -10,8 +10,8 @@ Design-Referenz basierend auf der modernisierten `index.html`. Alle Seiten solle
 
 | Tool | Einbindung |
 |------|-----------|
-| Tailwind CSS | `<script src="https://cdn.tailwindcss.com">` + Inline-Config |
-| Inter Font | Google Fonts: `Inter:wght@400;500;600;700;800` |
+| Tailwind CSS | Statisch gebaut: `css/tailwind.css` (Config in `tailwind.config.js`, Build: `sh build-css.sh`, auf GitHub automatisch per Action) |
+| Inter Font | Lokal: `fonts/inter/inter.css` (Variable Font, kein Google Fonts) |
 | Animationen | Custom CSS in `style.css` + IntersectionObserver in JS |
 | Icons | Inline-SVGs (Heroicons-Stil), kein Icon-Font |
 
@@ -21,31 +21,14 @@ Design-Referenz basierend auf der modernisierten `index.html`. Alle Seiten solle
 <!-- Schrift: Inter (lokal gehostet, KEIN Google Fonts – DSGVO) -->
 <link rel="stylesheet" href="fonts/inter/inter.css">
 
-<!-- Tailwind CSS CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: {
-        forest: { DEFAULT: '#1b4332', light: '#2d6a4f' },
-        sunflower: { DEFAULT: '#FFC107', hover: '#E6A800' },
-        brown: '#3E2723',
-        softwhite: '#FAFAF8',
-      },
-      fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-      }
-    }
-  }
-}
-</script>
-
 <!-- Custom Styles (Animationen etc.) -->
 <link rel="stylesheet" href="style.css">
+
+<!-- Tailwind: IMMER als letztes Element im <head> (wie früher das CDN, überschreibt style.css) -->
+<link rel="stylesheet" href="css/tailwind.css">
 ```
 
-> **Unterordner** (z.B. `vorschule/`): Pfade anpassen zu `../style.css`, `../images/...` etc.
+> **Unterordner** (z.B. `vorschule/`): Pfade anpassen zu `../style.css`, `../css/tailwind.css`, `../fonts/...`, `../images/...` etc. Nach neuen Seiten/Klassen: `sh build-css.sh`.
 
 ---
 

@@ -18,27 +18,10 @@
     <!-- Schrift: Inter (lokal gehostet) -->
     <link rel="stylesheet" href="fonts/inter/inter.css">
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              forest: { DEFAULT: '#1b4332', light: '#2d6a4f' },
-              sunflower: { DEFAULT: '#FFC107', hover: '#E6A800' },
-              brown: '#3E2723',
-              softwhite: '#FAFAF8',
-            },
-            fontFamily: {
-              sans: ['Inter', 'system-ui', 'sans-serif'],
-            },
-          }
-        }
-      }
-    </script>
 
     <link rel="stylesheet" href="style.css">
+    <!-- Tailwind (statisch gebaut, siehe build-css.sh) -->
+    <link rel="stylesheet" href="css/tailwind.css">
 </head>
 
 <body class="bg-softwhite text-brown font-sans antialiased">

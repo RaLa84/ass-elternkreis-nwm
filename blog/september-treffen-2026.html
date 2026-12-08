@@ -16,24 +16,6 @@
     <link rel="icon" href="../images/favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="stylesheet" href="../fonts/inter/inter.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forest: { DEFAULT: '#1b4332', light: '#2d6a4f' },
-            sunflower: { DEFAULT: '#FFC107', hover: '#E6A800' },
-            brown: '#3E2723',
-            softwhite: '#FAFAF8',
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-    </script>
     <link rel="stylesheet" href="../style.css">
     <script type="application/ld+json">
     {
@@ -60,6 +42,8 @@
     .prose-custom blockquote { border-left: 4px solid #FFC107; padding: 1rem 1.25rem; margin: 1.5rem 0; background: #FEFCE8; border-radius: 0 0.75rem 0.75rem 0; }
     .prose-custom blockquote p { margin-bottom: 0; color: #3E2723; font-style: italic; }
     </style>
+    <!-- Tailwind (statisch gebaut, siehe build-css.sh) -->
+    <link rel="stylesheet" href="../css/tailwind.css">
 </head>
 
 <body class="bg-softwhite text-brown font-sans antialiased">

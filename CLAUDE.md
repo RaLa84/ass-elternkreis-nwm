@@ -8,18 +8,24 @@ Static HTML/CSS/JS website for "ASS Elternkreis NWM" — a support group for par
 
 - **Domain:** www.ass-elternkreis-nwm.de
 - **Hosting:** GitHub Pages (see CNAME)
-- **No build system** — files are served as-is, no package manager or bundler
+- **Almost no build** — HTML is served as-is; only Tailwind CSS is compiled (see Development)
 
 ## Tech Stack
 
 - HTML5, vanilla CSS/JS
+- Tailwind CSS 3.4.17, statically built to `css/tailwind.css` (`faq.html` uses `css/tailwind-faq.css` with a lighter `forest` green). No CDN.
+- Inter Variable Font (self-hosted in fonts/inter/, no Google Fonts — required by datenschutz.html)
 - Bootstrap 5 (css/bootstrap.min.css, js/bootstrap.min.js)
 - Rubik Variable Font (self-hosted in Rubik/)
 - SheetDB API for contact form submissions (endpoint hardcoded in index.html)
 
 ## Development
 
-No build, test, or lint commands. Open HTML files directly in a browser or use any local static server (e.g., `python -m http.server`).
+Open HTML files directly in a browser or use any local static server (e.g., `python -m http.server`).
+
+**Tailwind:** after adding/changing pages or classes run `sh build-css.sh` (uses `npx tailwindcss@3.4.17`, config in `tailwind.config.js`). The GitHub Action `.github/workflows/tailwind.yml` rebuilds and commits the CSS on every push to main, so pull before working. The `<link>` to tailwind.css must be the **last element in `<head>`** (after style.css), matching the old CDN cascade order.
+
+No external resources (CDNs, Google Fonts) — everything is self-hosted for GDPR reasons.
 
 ## Architecture
 
