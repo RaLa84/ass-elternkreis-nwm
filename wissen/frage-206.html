@@ -3,31 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="&Uuml;bersicht aller Unterst&uuml;tzungsleistungen der Pflegekasse nach Pflegegrad (PG 1&ndash;5): Pflegegeld, Verhinderungspflege, Kurzzeitpflege und mehr. ASS Elternkreis NWM.">
+    <meta name="description" content="&Uuml;bersicht aller Unterst&uuml;tzungsleistungen der Pflegekasse nach Pflegegrad (PG 1&ndash;5), Stand Dezember 2026: Pflegegeld, Verhinderungs- und Kurzzeitpflege, Entlastungsbetrag &ndash; plus geplante Pflegereform 2027. ASS Elternkreis NWM.">
     <title>Unterst&uuml;tzungsleistungen der Pflegekasse im &Uuml;berblick — ASS Elternkreis NWM</title>
     <link rel="canonical" href="https://www.ass-elternkreis-nwm.de/wissen/frage-206.html">
     <link rel="icon" href="../images/favicon.ico" sizes="any">
     <link rel="icon" href="../images/favicon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="stylesheet" href="../fonts/inter/inter.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forest: { DEFAULT: '#1b4332', light: '#2d6a4f' },
-            sunflower: { DEFAULT: '#FFC107', hover: '#E6A800' },
-            brown: '#3E2723',
-            softwhite: '#FAFAF8',
-          },
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-          }
-        }
-      }
-    }
-    </script>
     <link rel="stylesheet" href="../style.css">
     <script type="application/ld+json">
     {
@@ -38,7 +20,7 @@
         "name": "Welche Unterst\u00fctzungsleistungen der Pflegekasse gibt es bei Autismus?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Autistische Menschen k\u00f6nnen je nach Pflegegrad (PG 1\u20135) Leistungen wie Pflegegeld, Pflegesachleistungen, Verhinderungspflege, Kurzzeitpflege, Entlastungsbetrag und Wohnraumanpassung erhalten. Die H\u00f6he richtet sich nach dem jeweiligen Pflegegrad."
+          "text": "Autistische Menschen k\u00f6nnen je nach Pflegegrad (PG 1\u20135) Leistungen wie Pflegegeld, Pflegesachleistungen, Verhinderungspflege, Kurzzeitpflege, Entlastungsbetrag und Wohnraumanpassung erhalten. Die H\u00f6he richtet sich nach dem jeweiligen Pflegegrad. F\u00fcr 2027 ist eine Pflegereform geplant, die unter anderem die Verhinderungspflege und die Schwellenwerte f\u00fcr die Pflegegrade 1 bis 3 ver\u00e4ndern soll."
         }
       }]
     }
@@ -57,6 +39,8 @@
     .prose-custom strong { color: #1f2937; font-weight: 700; }
     .prose-custom em { font-style: italic; }
     </style>
+    <!-- Tailwind (statisch gebaut, siehe build-css.sh) -->
+    <link rel="stylesheet" href="../css/tailwind.css">
 </head>
 
 <body class="bg-softwhite text-brown font-sans antialiased">
@@ -132,7 +116,7 @@
 <p>Autistische Menschen haben h&auml;ufig in den Bereichen 2, 3, 5 und 6 einen erh&ouml;hten Unterst&uuml;tzungsbedarf. Die Punktzahl aus allen Bereichen bestimmt den Pflegegrad.</p>
 
 <h2>Leistungen nach Pflegegrad im &Uuml;berblick</h2>
-<p>Die folgende Tabelle zeigt die wichtigsten Leistungen der Pflegekasse nach Pflegegrad (Stand: 2025):</p>
+<p>Die folgende Tabelle zeigt die wichtigsten Leistungen der Pflegekasse nach Pflegegrad, wie sie <strong>bis Ende 2026</strong> gelten (Stand: Dezember 2026). Was sich ab 2027 &auml;ndern soll, lesen Sie im Abschnitt <a href="#pflegereform-2027">Pflegereform 2027</a>.</p>
 
 <div class="overflow-x-auto my-4 rounded-lg border border-gray-200">
 <table class="min-w-full text-sm">
@@ -188,22 +172,14 @@
 <td class="px-3 py-2 text-center">25,50&nbsp;&euro;</td>
 </tr>
 <tr class="bg-gray-50 hover:bg-gray-100">
-<td class="px-3 py-2 font-medium">Verhinderungspflege &sect;39 SGB&nbsp;XI <span class="text-xs text-gray-400">(pro Jahr)</span></td>
+<td class="px-3 py-2 font-medium">Verhinderungs- &amp; Kurzzeitpflege &sect;42a SGB&nbsp;XI <span class="text-xs text-gray-400">(gemeinsamer Jahresbetrag)</span></td>
 <td class="px-3 py-2 text-center text-gray-400">&ndash;</td>
-<td class="px-3 py-2 text-center">1.685&nbsp;&euro;</td>
-<td class="px-3 py-2 text-center">1.685&nbsp;&euro;</td>
-<td class="px-3 py-2 text-center">1.685&nbsp;&euro;</td>
-<td class="px-3 py-2 text-center">1.685&nbsp;&euro;</td>
+<td class="px-3 py-2 text-center">3.539&nbsp;&euro;</td>
+<td class="px-3 py-2 text-center">3.539&nbsp;&euro;</td>
+<td class="px-3 py-2 text-center">3.539&nbsp;&euro;</td>
+<td class="px-3 py-2 text-center">3.539&nbsp;&euro;</td>
 </tr>
 <tr class="bg-white hover:bg-gray-50">
-<td class="px-3 py-2 font-medium">Kurzzeitpflege &sect;42 SGB&nbsp;XI <span class="text-xs text-gray-400">(pro Jahr)</span></td>
-<td class="px-3 py-2 text-center text-gray-400">&ndash;</td>
-<td class="px-3 py-2 text-center">1.854&nbsp;&euro;</td>
-<td class="px-3 py-2 text-center">1.854&nbsp;&euro;</td>
-<td class="px-3 py-2 text-center">1.854&nbsp;&euro;</td>
-<td class="px-3 py-2 text-center">1.854&nbsp;&euro;</td>
-</tr>
-<tr class="bg-gray-50 hover:bg-gray-100">
 <td class="px-3 py-2 font-medium">Teilstation&auml;re Pflege &sect;41 SGB&nbsp;XI <span class="text-xs text-gray-400">(pro Monat)</span></td>
 <td class="px-3 py-2 text-center text-gray-400">&ndash;</td>
 <td class="px-3 py-2 text-center">721&nbsp;&euro;</td>
@@ -211,7 +187,7 @@
 <td class="px-3 py-2 text-center">1.685&nbsp;&euro;</td>
 <td class="px-3 py-2 text-center">2.085&nbsp;&euro;</td>
 </tr>
-<tr class="bg-white hover:bg-gray-50">
+<tr class="bg-gray-50 hover:bg-gray-100">
 <td class="px-3 py-2 font-medium">Wohnraumanpassung &sect;40 SGB&nbsp;XI <span class="text-xs text-gray-400">(pro Ma&szlig;nahme)</span></td>
 <td class="px-3 py-2 text-center">4.180&nbsp;&euro;</td>
 <td class="px-3 py-2 text-center">4.180&nbsp;&euro;</td>
@@ -219,7 +195,7 @@
 <td class="px-3 py-2 text-center">4.180&nbsp;&euro;</td>
 <td class="px-3 py-2 text-center">4.180&nbsp;&euro;</td>
 </tr>
-<tr class="bg-gray-50 hover:bg-gray-100">
+<tr class="bg-white hover:bg-gray-50">
 <td class="px-3 py-2 font-medium">Vollstation&auml;re Pflege &sect;43 SGB&nbsp;XI <span class="text-xs text-gray-400">(pro Monat)</span></td>
 <td class="px-3 py-2 text-center text-gray-400">&ndash;</td>
 <td class="px-3 py-2 text-center">805&nbsp;&euro;</td>
@@ -232,7 +208,7 @@
 </div>
 
 <div class="bg-blue-50 border-l-4 border-blue-500 p-4 my-4 rounded-r-lg">
-<p class="mb-0"><strong>Hinweis:</strong> Die Betr&auml;ge basieren auf dem Stand 2025. Die Bundesregierung passt die Leistungss&auml;tze regelm&auml;&szlig;ig an. Pr&uuml;fen Sie aktuelle &Auml;nderungen bei Ihrer Pflegekasse.</p>
+<p class="mb-0"><strong>Hinweis:</strong> Die Betr&auml;ge gelten seit Januar 2025 unver&auml;ndert und bleiben bis zum 31.12.2026 g&uuml;ltig. F&uuml;r 2027 plant die Bundesregierung eine Pflegereform, siehe <a href="#pflegereform-2027">unten</a>. Pr&uuml;fen Sie aktuelle &Auml;nderungen bei Ihrer Pflegekasse.</p>
 </div>
 
 <h2>Die wichtigsten Leistungen im Detail</h2>
@@ -244,13 +220,13 @@
 <p><strong>Pflegesachleistungen</strong> werden nicht ausgezahlt, sondern direkt mit einem zugelassenen Pflegedienst abgerechnet. Der Pflegedienst &uuml;bernimmt dann Aufgaben wie Unterst&uuml;tzung bei der K&ouml;rperpflege, Mahlzeitenzubereitung oder Betreuung. F&uuml;r autistische Menschen kann dies auch <strong>Alltagsbegleitung und Strukturhilfe</strong> umfassen. Pflegegeld und Pflegesachleistungen k&ouml;nnen als sogenannte <strong>Kombinationsleistung</strong> anteilig kombiniert werden.</p>
 
 <h3>Entlastungsbetrag (&sect;45b SGB XI)</h3>
-<p>Der <strong>Entlastungsbetrag</strong> von 131 Euro monatlich steht allen Pflegegraden zur Verf&uuml;gung und kann f&uuml;r anerkannte Entlastungsangebote genutzt werden: Betreuungsgruppen, Alltagsbegleitung, hauswirtschaftliche Hilfe oder teilstation&auml;re Tagesbetreuung. Nicht genutzte Betr&auml;ge k&ouml;nnen innerhalb des Kalenderjahres und bis zum 30. Juni des Folgejahres angespart werden.</p>
+<p>Der <strong>Entlastungsbetrag</strong> von 131 Euro monatlich steht allen Pflegegraden zur Verf&uuml;gung und kann f&uuml;r anerkannte Entlastungsangebote genutzt werden: Betreuungsgruppen, Alltagsbegleitung, hauswirtschaftliche Hilfe oder teilstation&auml;re Tagesbetreuung. Nicht genutzte Betr&auml;ge k&ouml;nnen innerhalb des Kalenderjahres und bis zum 30. Juni des Folgejahres angespart werden. <em>Ab 2027 soll sich das &auml;ndern, siehe <a href="#pflegereform-2027">Pflegereform 2027</a>.</em></p>
 
 <h3>Verhinderungspflege (&sect;39 SGB XI)</h3>
-<p>Wenn die Hauptpflegeperson ausf&auml;llt &ndash; etwa wegen Krankheit, Urlaub oder einfach einer dringend ben&ouml;tigten Auszeit &ndash; springt die <strong>Verhinderungspflege</strong> ein. Der j&auml;hrliche Betrag von 1.685 Euro kann f&uuml;r Ersatzpflege durch andere Personen oder Dienste genutzt werden. Besonders wichtig f&uuml;r Eltern autistischer Kinder: Auch <strong>stundenweise Betreuung</strong> (unter 8 Stunden am Tag) ist m&ouml;glich, ohne dass die Tage vom Gesamtkontingent abgezogen werden.</p>
+<p>Wenn die Hauptpflegeperson ausf&auml;llt &ndash; etwa wegen Krankheit, Urlaub oder einfach einer dringend ben&ouml;tigten Auszeit &ndash; springt die <strong>Verhinderungspflege</strong> ein. Sie kann f&uuml;r Ersatzpflege durch andere Personen oder Dienste genutzt werden, f&uuml;r bis zu acht Wochen im Jahr. Bezahlt wird sie aus dem <strong>gemeinsamen Jahresbetrag</strong> (siehe unten). Besonders wichtig f&uuml;r Eltern autistischer Kinder: Auch <strong>stundenweise Betreuung</strong> (unter 8 Stunden am Tag) ist m&ouml;glich, ohne dass das Pflegegeld gek&uuml;rzt wird.</p>
 
 <h3>Kurzzeitpflege (&sect;42 SGB XI)</h3>
-<p>Die <strong>Kurzzeitpflege</strong> erm&ouml;glicht eine vor&uuml;bergehende vollstation&auml;re Unterbringung, etwa nach einem Krankenhausaufenthalt oder in Krisensituationen. Der Jahresbetrag liegt bei 1.854 Euro f&uuml;r bis zu acht Wochen.</p>
+<p>Die <strong>Kurzzeitpflege</strong> erm&ouml;glicht eine vor&uuml;bergehende vollstation&auml;re Unterbringung, etwa nach einem Krankenhausaufenthalt oder in Krisensituationen. Auch sie wird aus dem gemeinsamen Jahresbetrag bezahlt.</p>
 
 <h3>Teilstation&auml;re Pflege (&sect;41 SGB XI)</h3>
 <p>Die <strong>Tages- oder Nachtpflege</strong> in einer Einrichtung kann erg&auml;nzend zum Pflegegeld oder zu Pflegesachleistungen in Anspruch genommen werden &ndash; ohne Anrechnung. F&uuml;r autistische Menschen kommen hier spezialisierte Tagesf&ouml;rderst&auml;tten in Frage.</p>
@@ -258,15 +234,44 @@
 <h3>Wohnraumanpassung (&sect;40 SGB XI)</h3>
 <p>Bis zu <strong>4.180 Euro pro Ma&szlig;nahme</strong> k&ouml;nnen f&uuml;r barrierefreie Umbauten beantragt werden. F&uuml;r autistische Menschen kann das beispielsweise den Einbau schallged&auml;mmter Fenster, die Einrichtung eines Reizreduktionsraums oder die Installation spezieller T&uuml;rsicherungen umfassen.</p>
 
-<h2>Kombination von Verhinderungspflege und Kurzzeitpflege</h2>
-<p>Eine besonders wertvolle Option f&uuml;r Familien: Die Budgets f&uuml;r Verhinderungspflege und Kurzzeitpflege k&ouml;nnen <strong>teilweise miteinander kombiniert</strong> werden:</p>
+<h2>Der gemeinsame Jahresbetrag f&uuml;r Verhinderungs- und Kurzzeitpflege</h2>
+<p>Seit dem <strong>1. Juli 2025</strong> gibt es f&uuml;r Verhinderungspflege und Kurzzeitpflege keine getrennten Budgets mehr. Stattdessen steht ab Pflegegrad&nbsp;2 ein <strong>gemeinsamer Jahresbetrag von 3.539 Euro</strong> zur Verf&uuml;gung (&sect;42a SGB&nbsp;XI):</p>
 <ul>
-<li>Bis zu <strong>50 % des Kurzzeitpflegebudgets</strong> (927 Euro) k&ouml;nnen f&uuml;r Verhinderungspflege genutzt werden &ndash; das erh&ouml;ht den Verhinderungspflege-Betrag auf bis zu <strong>2.612 Euro</strong></li>
-<li>Umgekehrt k&ouml;nnen bis zu <strong>100 % des Verhinderungspflegebudgets</strong> (1.685 Euro) auf die Kurzzeitpflege &uuml;bertragen werden &ndash; das erh&ouml;ht den Kurzzeitpflege-Betrag auf bis zu <strong>3.539 Euro</strong></li>
+<li>Sie entscheiden selbst, wie Sie den Betrag auf Verhinderungs- und Kurzzeitpflege aufteilen.</li>
+<li>Die fr&uuml;here <strong>Vorpflegezeit</strong> von sechs Monaten f&uuml;r die Verhinderungspflege ist weggefallen.</li>
+<li>Nicht genutzte Betr&auml;ge verfallen am Jahresende. Rechnungen f&uuml;r 2026 k&ouml;nnen Sie aber noch bis Ende 2027 einreichen.</li>
 </ul>
 
 <div class="bg-green-50 border-l-4 border-green-500 p-4 my-4 rounded-r-lg">
 <p class="mb-0"><strong>Tipp:</strong> F&uuml;hren Sie ein <strong>Pflegetagebuch</strong>, in dem Sie den t&auml;glichen Unterst&uuml;tzungsbedarf dokumentieren. Notieren Sie alle Situationen, in denen Anleitung, Beaufsichtigung oder aktive Hilfe n&ouml;tig ist &ndash; auch n&auml;chtliche Unterst&uuml;tzung, Hilfe bei der Tagesstruktur und Begleitung au&szlig;er Haus. Dieses Tagebuch ist Gold wert bei der MDK-Begutachtung.</p>
+</div>
+
+<h2 id="pflegereform-2027">Pflegereform 2027: Was ist geplant?</h2>
+<p>Mit dem <strong>Pflegeneuordnungsgesetz (PNOG)</strong> will die Bundesregierung die Pflegeversicherung umbauen. Anfang Dezember 2026 haben sich Union und SPD auf &Auml;nderungen am urspr&uuml;nglichen Entwurf geeinigt. Der <strong>Bundestag</strong> soll am <strong>11. Dezember 2026</strong> abstimmen, der <strong>Bundesrat</strong> am <strong>18. Dezember 2026</strong> beraten. Die ersten Teile sollen am <strong>1. Januar 2027</strong> in Kraft treten.</p>
+
+<div class="bg-amber-50 border-l-4 border-amber-500 p-4 my-4 rounded-r-lg">
+<p class="mb-0"><strong>Achtung, noch nicht beschlossen:</strong> Die folgenden Punkte beruhen auf der Koalitionseinigung (Stand: 8. Dezember 2026). Bundestag und Bundesrat k&ouml;nnen noch &Auml;nderungen vornehmen. Bis zum Inkrafttreten gilt das bisherige Recht. Wir aktualisieren diesen Artikel, sobald das Gesetz verabschiedet ist.</p>
+</div>
+
+<h3>Die wichtigsten geplanten &Auml;nderungen</h3>
+<ul>
+<li><strong>Pflegegeld:</strong> Die urspr&uuml;nglich f&uuml;r 2027 geplante Erh&ouml;hung entf&auml;llt. Das Pflegegeld bleibt 2027 bei 347 / 599 / 800 / 990&nbsp;Euro (PG&nbsp;2&ndash;5). Ab dem <strong>1. Januar 2028</strong> soll es um je 9&nbsp;Euro steigen.</li>
+<li><strong>Pflegesachleistungen:</strong> bleiben auf dem Niveau von 2026.</li>
+<li><strong>Entlastungsbetrag:</strong> bleibt bei 131&nbsp;Euro im Monat, soll aber k&uuml;nftig <strong>pro Quartal</strong> abgerechnet werden (bis zu 393&nbsp;Euro je Vierteljahr). Wie lange nicht genutzte Betr&auml;ge dann noch &uuml;bertragen werden k&ouml;nnen, ist noch unklar. Das langfristige Ansparen bis zum Folgejahr d&uuml;rfte aber wegfallen.</li>
+<li><strong>Verhinderungspflege:</strong> bleibt erhalten, wird aber je nach Pflegegrad <strong>gedeckelt</strong>: etwa 1.100&nbsp;Euro (PG&nbsp;2), 1.650&nbsp;Euro (PG&nbsp;3), 2.375&nbsp;Euro (PG&nbsp;4) und 3.000&nbsp;Euro (PG&nbsp;5) im Jahr. Heute k&ouml;nnen bis zu 3.539&nbsp;Euro daf&uuml;r eingesetzt werden. Eine Familie mit Pflegegrad&nbsp;2 h&auml;tte damit deutlich weniger f&uuml;r Ersatzpflege zu Hause zur Verf&uuml;gung.</li>
+<li><strong>Pflegegrad&nbsp;1:</strong> Wer Ende 2026 bereits Pflegegrad&nbsp;1 hat, beh&auml;lt den Entlastungsbetrag (131&nbsp;Euro) und die Pflegehilfsmittel-Pauschale (42&nbsp;Euro) bis zum <strong>30. Juni 2028</strong>. Ob Neueinstufungen in Pflegegrad&nbsp;1 ab 2027 noch einen Anspruch haben, ist bislang offen.</li>
+<li><strong>H&ouml;here H&uuml;rden bei der Begutachtung:</strong> F&uuml;r die Pflegegrade 1 bis 3 sollen mehr Punkte n&ouml;tig werden: Pflegegrad&nbsp;1 ab 15 statt 12,5 Punkten, Pflegegrad&nbsp;2 ab 30 statt 27 und Pflegegrad&nbsp;3 ab 50 statt 47,5 Punkten. Die Grenzen f&uuml;r Pflegegrad&nbsp;4 und 5 bleiben gleich.</li>
+<li><strong>Bestandsschutz:</strong> Ein bereits bestehender Pflegegrad soll nicht allein wegen der neuen Punktgrenzen verloren gehen, auch nicht bei einer Wiederholungsbegutachtung. Eine Herabstufung bleibt m&ouml;glich, wenn sich die Selbstst&auml;ndigkeit tats&auml;chlich verbessert hat.</li>
+</ul>
+<p>Gerade bei autistischen Kindern liegt die Punktzahl oft knapp an einer Grenze, weil der Unterst&uuml;tzungsbedarf vor allem in den Bereichen Kognition, Verhalten und Alltagsgestaltung entsteht. Die h&ouml;heren Schwellenwerte k&ouml;nnen deshalb f&uuml;r Erstantr&auml;ge ab 2027 sp&uuml;rbar sein.</p>
+
+<div class="bg-green-50 border-l-4 border-green-500 p-4 my-4 rounded-r-lg">
+<p class="mb-2"><strong>Was Sie jetzt noch tun k&ouml;nnen:</strong></p>
+<ul class="mb-0">
+<li><strong>Antrag noch 2026 stellen:</strong> Nach dem Entwurf gilt das Recht am Tag des Antragseingangs. Ein Antrag, der bis zum 31.12.2026 bei der Pflegekasse eingeht, wird nach den bisherigen Punktgrenzen bewertet, auch wenn die Begutachtung erst 2027 stattfindet. Ein formloser Anruf oder Brief gen&uuml;gt. Lassen Sie sich den Eingang best&auml;tigen.</li>
+<li><strong>Verhinderungspflege 2026 nutzen:</strong> Der gemeinsame Jahresbetrag von 3.539&nbsp;Euro verf&auml;llt am Jahresende. Rechnungen k&ouml;nnen Sie bis Ende 2027 nachreichen.</li>
+<li><strong>Offene Entlastungsbetr&auml;ge einsetzen:</strong> Pr&uuml;fen Sie bei Ihrer Pflegekasse, wie viel Sie noch angespart haben.</li>
+</ul>
 </div>
 
 <h2>So beantragen Sie einen Pflegegrad</h2>
@@ -302,7 +307,10 @@
                         <li><a href="https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/pflegeantrag-und-leistungen/alle-leistungen-der-pflegekasse-im-ueberblick-13422" target="_blank" rel="noopener">Verbraucherzentrale &ndash; Alle Leistungen der Pflegekasse im &Uuml;berblick</a></li>
                         <li><a href="https://www.sozialgesetzbuch-sgb.de/sgbxi/1.html" target="_blank" rel="noopener">SGB XI &ndash; Soziale Pflegeversicherung (Gesetzestext)</a></li>
                         <li><a href="https://www.autismus.de/recht-und-gesellschaft/pflege.html" target="_blank" rel="noopener">Bundesverband Autismus Deutschland e.V. &ndash; Pflege und Pflegeversicherung</a></li>
-                        <li><a href="https://www.pflege.de/pflegekasse-pflegerecht/pflegeleistungen/" target="_blank" rel="noopener">pflege.de &ndash; Pflegeleistungen 2025: Leistungen der Pflegekasse im &Uuml;berblick</a></li>
+                        <li><a href="https://www.pflege.de/pflegekasse-pflegerecht/pflegeleistungen/" target="_blank" rel="noopener">pflege.de &ndash; Leistungen der Pflegekasse im &Uuml;berblick</a></li>
+                        <li><a href="https://www.buerger-geld.org/news/pflege/pflegereform-nach-der-einigung-was-fuer-pflegegrad-1-bis-5-gelten-soll-verhinderungspflege-kuenftig-1-100-bis-3-000-euro/" target="_blank" rel="noopener">buerger-geld.org &ndash; Pflegereform nach der Einigung: Was f&uuml;r Pflegegrad 1 bis 5 gelten soll (06.12.2026)</a></li>
+                        <li><a href="https://pflege-dschungel.de/pflegereform-2027/" target="_blank" rel="noopener">Pflege-Dschungel &ndash; Pflegereform 2027: Stand, Zeitplan und was sich &auml;ndert</a></li>
+                        <li><a href="https://www.altenpflege.de/magazin/pflegepolitik-recht/pflegereform-bundestag-11-dezember-abstimmen-717" target="_blank" rel="noopener">Altenpflege &ndash; Pflegereform: Bundestag soll am 11. Dezember abstimmen</a></li>
                     </ul>
                 </div>
 </div>
